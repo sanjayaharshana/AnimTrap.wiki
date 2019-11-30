@@ -2,9 +2,11 @@
 
 Now let's try an example using the above header template. Try the following example hover your mouse.is that animted?
 
-` <div class="anim-hover-grow">
-            AnimTrap Hover Glow
-            </div>`
+```html
+<div class="anim-hover-grow">
+    AnimTrap Hover Glow
+</div>
+```
 
 ## Basic Animation
 
